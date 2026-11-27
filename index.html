@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esraa Khaled — UI/UX Designer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Esraa Khaled, UI/UX Designer creating intuitive, user-centered mobile applications, websites, and dashboards.">
+  <meta name="author" content="Esraa Khaled">
+  <meta property="og:title" content="Esraa Khaled — UI/UX Designer">
+  <meta property="og:description" content="Designing digital experiences that make a difference. Explore UI/UX projects, design process, services, and pricing.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Space Grotesk (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Esraa Khaled Home">
+        <span class="brand-mark" aria-hidden="true">EK</span>
+        <span class="brand-text">Esraa Khaled</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#process" class="nav-link" data-section="process">My Design Process</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#pricing" class="nav-link" data-section="pricing">Prices</a></li>
+          <li><a href="#testimonials" class="nav-link" data-section="testimonials">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Toggle Dark / Light Mode"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </span>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's Talk</a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about">About Me</a></li>
+          <li><a href="#education" class="mobile-nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#process" class="mobile-nav-link" data-section="process">My Design Process</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-section="services">Services</a></li>
+          <li><a href="#pricing" class="mobile-nav-link" data-section="pricing">Prices</a></li>
+          <li><a href="#testimonials" class="mobile-nav-link" data-section="testimonials">Testimonials</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="#contact" class="btn btn-primary btn-block mobile-cta">Let's Talk</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="hero-organic-bg" aria-hidden="true">
+        <span class="organic-shape organic-shape-1"></span>
+        <span class="organic-shape organic-shape-2"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-intro-row">
+            <span class="intro-pill">HELLO, I'M ESRAA KHALED</span>
+            <span class="role-badge">UI/UX DESIGNER</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Designing Digital Experiences That <span class="title-highlight">Make a Difference</span>
+          </h1>
+
+          <p class="hero-description">
+            I create intuitive, user-centered digital experiences that combine functionality, simplicity, and aesthetics.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>View My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline btn-lg">Let's Talk</a>
+          </div>
+        </div>
+
+        <!-- Floating Mockup Composition -->
+        <div class="hero-visual reveal" aria-label="Visual showcase of Mobile Application Design, Website Design, and Dashboard Design">
+          <div class="mockup-stage">
+            <div class="stage-blob stage-blob-lavender" aria-hidden="true"></div>
+            <div class="stage-blob stage-blob-lime" aria-hidden="true"></div>
+
+            <!-- Website Design Floating Frame -->
+            <article class="mockup-frame mockup-website">
+              <header class="mockup-bar">
+                <div class="mockup-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="mockup-tag">Website Design</span>
+              </header>
+              <div class="mockup-body">
+                <div class="mock-web-hero">
+                  <div class="mock-line mock-line-lg"></div>
+                  <div class="mock-line mock-line-sm"></div>
+                  <div class="mock-pill-btn"></div>
+                </div>
+                <div class="mock-web-cards" aria-hidden="true">
+                  <div class="mock-mini-box box-purple"></div>
+                  <div class="mock-mini-box box-lime"></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Dashboard Design Floating Frame -->
+            <article class="mockup-frame mockup-dashboard">
+              <header class="mockup-bar">
+                <span class="mockup-tag mockup-tag-lime">Dashboard Design</span>
+                <span class="mockup-status-dot" aria-hidden="true"></span>
+              </header>
+              <div class="mockup-body">
+                <div class="mock-kpis" aria-hidden="true">
+                  <div class="mock-kpi">
+                    <span class="kpi-bar kpi-purple"></span>
+                    <span class="kpi-sub"></span>
+                  </div>
+                  <div class="mock-kpi">
+                    <span class="kpi-bar kpi-lime"></span>
+                    <span class="kpi-sub"></span>
+                  </div>
+                </div>
+                <div class="mock-chart" aria-hidden="true">
+                  <span style="height: 44%"></span>
+                  <span style="height: 70%"></span>
+                  <span style="height: 55%"></span>
+                  <span style="height: 92%" class="chart-active"></span>
+                  <span style="height: 68%"></span>
+                  <span style="height: 82%"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Mobile Application Design Floating Frame -->
+            <article class="mockup-frame mockup-mobile">
+              <div class="mobile-notch" aria-hidden="true"></div>
+              <header class="mockup-mobile-head">
+                <span class="mockup-tag mockup-tag-dark">Mobile Application Design</span>
+              </header>
+              <div class="mockup-mobile-screen" aria-hidden="true">
+                <div class="mobile-hero-card">
+                  <span class="mobile-chip"></span>
+                  <span class="mobile-title-line"></span>
+                </div>
+                <div class="mobile-list-item">
+                  <span class="item-icon icon-purple"></span>
+                  <span class="item-lines"></span>
+                </div>
+                <div class="mobile-list-item">
+                  <span class="item-icon icon-lime"></span>
+                  <span class="item-lines"></span>
+                </div>
+                <div class="mobile-bottom-cta"></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">ABOUT ME</span>
+          <h2 id="about-heading" class="section-title">Crafting Thoughtful Interfaces From Concept to Launch</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-story card-editorial reveal">
+            <p class="about-lead">
+              I started my UI/UX Design career in 2022 after graduating from the Faculty of Computers and Information, driven by a passion for turning complex ideas into clear, engaging digital products.
+            </p>
+            <p>
+              To strengthen my craft, I studied UI/UX Design at both <strong>ITI</strong> and <strong>NTI</strong>, combining technical foundations with structured user experience methodologies. Along the way, I gained hands-on experience across professional companies and freelance collaborations.
+            </p>
+            <p>
+              I have worked across mobile applications, websites, dashboards, and e-commerce platforms—bringing together problem-solving, deep user understanding, visual creativity, and sharp attention to detail.
+            </p>
+            <p>
+              I strongly believe in continuous learning and professional development, and I genuinely enjoy helping businesses transform their ideas into successful digital experiences.
+            </p>
+          </div>
+
+          <aside class="about-highlights reveal" aria-label="Career Highlights">
+            <div class="highlight-card highlight-lime">
+              <span class="highlight-label">Career Journey</span>
+              <strong class="highlight-value">Started in 2022</strong>
+              <p class="highlight-note">Growing across companies and freelance projects.</p>
+            </div>
+
+            <div class="highlight-card highlight-lavender">
+              <span class="highlight-label">Specialized Training</span>
+              <strong class="highlight-value">ITI &amp; NTI</strong>
+              <p class="highlight-note">UI/UX Design programs built on a Computer Science degree.</p>
+            </div>
+
+            <div class="highlight-card">
+              <span class="highlight-label">Product Scope</span>
+              <strong class="highlight-value">Apps, Web &amp; Dashboards</strong>
+              <p class="highlight-note">Including full e-commerce platforms and design systems.</p>
+            </div>
+
+            <div class="highlight-card highlight-dark">
+              <span class="highlight-label">Design Approach</span>
+              <strong class="highlight-value">User + Business Alignment</strong>
+              <p class="highlight-note">Problem-solving paired with visual creativity and detail.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="section education-section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">EDUCATION</span>
+          <h2 id="education-heading" class="section-title">Academic Foundation &amp; Specialized Training</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card reveal">
+            <div class="edu-year-badge">Graduated: 2021</div>
+            <h3 class="edu-title">Faculty of Computers and Information</h3>
+            <p class="edu-institution">Mansoura University</p>
+            <div class="edu-accent-bar" aria-hidden="true"></div>
+          </article>
+
+          <article class="edu-card edu-card-featured reveal">
+            <div class="edu-year-badge badge-lime">Graduated: 2022</div>
+            <h3 class="edu-title">UI/UX Design Program</h3>
+            <p class="edu-institution">ITI – Information Technology Institute</p>
+            <div class="edu-accent-bar" aria-hidden="true"></div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-year-badge badge-lavender">2026</div>
+            <h3 class="edu-title">UI/UX Design</h3>
+            <p class="edu-institution">NTI – National Telecommunication Institute</p>
+            <div class="edu-accent-bar" aria-hidden="true"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WORK EXPERIENCE SECTION ==================== -->
+    <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">WORK EXPERIENCE</span>
+            <h2 id="experience-heading" class="section-title">Professional Roles &amp; Collaborations</h2>
+          </div>
+          <p class="section-note">
+            Several roles ran concurrently across company positions, part-time engagements, and freelance projects—each timeline reflects actual dates.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="exp-card exp-card-current reveal">
+            <div class="exp-top">
+              <span class="exp-period exp-period-active">March 2026 – Present</span>
+              <span class="exp-company">Foto Dev</span>
+            </div>
+            <h3 class="exp-role">UI/UX Designer</h3>
+            <ul class="exp-tags">
+              <li>Mobile Applications</li>
+              <li>Websites</li>
+              <li>Dashboards</li>
+              <li>UX Research</li>
+              <li>Design Systems</li>
+              <li>Prototyping</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <span class="exp-period">2024 – Early 2026</span>
+              <span class="exp-company">Freelance</span>
+            </div>
+            <h3 class="exp-role">Freelance UI/UX Designer</h3>
+            <ul class="exp-tags">
+              <li>Mobile Applications</li>
+              <li>Websites</li>
+              <li>Dashboards</li>
+              <li>E-commerce Platforms</li>
+              <li>UX Research</li>
+              <li>User Flows</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <span class="exp-period">September 2023 – January 2026</span>
+              <span class="exp-company">Tjaara</span>
+            </div>
+            <h3 class="exp-role">UI/UX Designer</h3>
+            <ul class="exp-tags">
+              <li>Mobile Applications</li>
+              <li>Web Platforms</li>
+              <li>E-commerce Projects</li>
+              <li>E-commerce Themes</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <span class="exp-period">September 2023 – 2024</span>
+              <span class="exp-company">Stride Media</span>
+            </div>
+            <h3 class="exp-role">UI/UX Designer – Part-time</h3>
+            <ul class="exp-tags">
+              <li>Website Design</li>
+              <li>Landing Pages</li>
+              <li>UI/UX Projects</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <span class="exp-period">2022 – December 2023</span>
+              <span class="exp-company">Ejjadh</span>
+            </div>
+            <h3 class="exp-role">UI/UX Designer</h3>
+            <ul class="exp-tags">
+              <li>Mobile Application Design</li>
+              <li>Web Platform Design</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION (BENTO GRID) ==================== -->
+    <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">SKILLS &amp; CAPABILITIES</span>
+          <h2 id="skills-heading" class="section-title">Crafted Through UX Strategy &amp; Visual Precision</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- UI Design Card -->
+          <article class="bento-card bento-ui reveal">
+            <div class="bento-header">
+              <div class="bento-icon icon-bg-purple" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="18" x="3" y="3" rx="3"></rect>
+                  <path d="M3 9h18M9 21V9"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="bento-kicker">01 / Interface</span>
+                <h3 class="bento-title">UI Design</h3>
+              </div>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Visual Design</li>
+              <li class="skill-chip">Typography</li>
+              <li class="skill-chip">Color Theory</li>
+              <li class="skill-chip">Responsive Design</li>
+              <li class="skill-chip">Design Systems</li>
+            </ul>
+          </article>
+
+          <!-- UX Design Card -->
+          <article class="bento-card bento-ux reveal">
+            <div class="bento-header">
+              <div class="bento-icon icon-bg-lime" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M3 12h6m6 0h6M12 3v6m0 6v6"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="bento-kicker">02 / Experience</span>
+                <h3 class="bento-title">UX Design</h3>
+              </div>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">User Research</li>
+              <li class="skill-chip">User Personas</li>
+              <li class="skill-chip">User Journey</li>
+              <li class="skill-chip">User Flows</li>
+              <li class="skill-chip">Wireframing</li>
+              <li class="skill-chip">Usability Testing</li>
+            </ul>
+          </article>
+
+          <!-- Tools Card -->
+          <article class="bento-card bento-tools reveal">
+            <div class="bento-header">
+              <div class="bento-icon icon-bg-lavender" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="bento-kicker">03 / Software</span>
+                <h3 class="bento-title">Tools</h3>
+              </div>
+            </div>
+            <div class="tools-stack">
+              <div class="tool-item">
+                <span class="tool-dot dot-purple" aria-hidden="true"></span>
+                <span>Figma</span>
+              </div>
+              <div class="tool-item">
+                <span class="tool-dot dot-lime" aria-hidden="true"></span>
+                <span>FigJam</span>
+              </div>
+              <div class="tool-item">
+                <span class="tool-dot dot-lavender" aria-hidden="true"></span>
+                <span>Adobe XD</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MY DESIGN PROCESS SECTION ==================== -->
+    <section class="section process-section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">MY DESIGN PROCESS</span>
+          <h2 id="process-heading" class="section-title">From Discovery to Developer Handoff</h2>
+        </div>
+
+        <ol class="process-timeline">
+          <li class="process-step reveal">
+            <span class="process-num">01</span>
+            <h3 class="process-title">Understand</h3>
+            <p class="process-desc">Understanding the business goals, project requirements, and user needs.</p>
+          </li>
+
+          <li class="process-step reveal">
+            <span class="process-num">02</span>
+            <h3 class="process-title">Research</h3>
+            <p class="process-desc">Gathering insights through UX Research and understanding the target audience.</p>
+          </li>
+
+          <li class="process-step reveal">
+            <span class="process-num">03</span>
+            <h3 class="process-title">Define</h3>
+            <p class="process-desc">Identifying problems, organizing requirements, and creating User Flows.</p>
+          </li>
+
+          <li class="process-step reveal">
+            <span class="process-num">04</span>
+            <h3 class="process-title">Wireframe</h3>
+            <p class="process-desc">Creating low-fidelity wireframes and defining the screen structure.</p>
+          </li>
+
+          <li class="process-step reveal">
+            <span class="process-num">05</span>
+            <h3 class="process-title">UI Design</h3>
+            <p class="process-desc">Creating visually appealing, consistent, and user-centered interfaces.</p>
+          </li>
+
+          <li class="process-step reveal">
+            <span class="process-num">06</span>
+            <h3 class="process-title">Prototype &amp; Handoff</h3>
+            <p class="process-desc">Building interactive prototypes and preparing designs for developer handoff.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">SELECTED PROJECTS</span>
+            <h2 id="projects-heading" class="section-title">Featured Work &amp; Case Studies</h2>
+          </div>
+
+          <!-- Category Filters -->
+          <div class="project-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="Mobile Apps" aria-pressed="false">Mobile Apps</button>
+            <button type="button" class="filter-btn" data-filter="Websites" aria-pressed="false">Websites</button>
+            <button type="button" class="filter-btn" data-filter="Dashboards" aria-pressed="false">Dashboards</button>
+          </div>
+        </div>
+
+        <p class="sr-only" id="projects-live-status" aria-live="polite"></p>
+
+        <!-- Featured Projects (Rendered dynamically from script.js) -->
+        <div class="featured-projects-grid" id="featured-projects-container"></div>
+
+        <!-- Other Projects Grid (Rendered dynamically from script.js) -->
+        <div class="projects-grid" id="projects-grid-container"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="section services-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">SERVICES</span>
+          <h2 id="services-heading" class="section-title">How I Can Help Your Product</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2"></rect>
+                  <path d="M12 18h.01"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Mobile App Design</h3>
+            <p class="service-desc">Designing intuitive mobile experiences with user-centered interfaces and clear navigation.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="M2 8h20"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Website Design</h3>
+            <p class="service-desc">Creating modern, responsive websites that balance usability and visual appeal.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="M18 17V9M13 17V5M8 17v-3"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Dashboard Design</h3>
+            <p class="service-desc">Designing organized, data-driven dashboards with clear information hierarchy.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">04</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">UX Research</h3>
+            <p class="service-desc">Understanding users, identifying pain points, and discovering opportunities for better experiences.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">05</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+                  <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+                  <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+                  <path d="M6.5 10v4.5a2 2 0 0 0 2 2H14"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Wireframing &amp; Prototyping</h3>
+            <p class="service-desc">Turning ideas into structured wireframes and interactive prototypes.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">06</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">UI Design</h3>
+            <p class="service-desc">Creating polished, consistent, and visually engaging user interfaces.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRICING SECTION ==================== -->
+    <section class="section pricing-section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">PRICES &amp; PACKAGES</span>
+          <h2 id="pricing-heading" class="section-title">Transparent Starting Packages</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Basic Package -->
+          <article class="pricing-card reveal">
+            <div class="pricing-head">
+              <h3 class="pricing-name">Basic Package</h3>
+              <p class="pricing-label">Starting from</p>
+              <div class="pricing-amount">$500</div>
+            </div>
+            <ul class="pricing-features">
+              <li>Basic UX/UI Design</li>
+              <li>Up to 5 Screens</li>
+              <li>Basic User Flow</li>
+              <li>Interactive Prototype</li>
+              <li>2 Revision Rounds</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block pricing-cta" data-package="Basic Package">Let's Discuss Your Project</a>
+          </article>
+
+          <!-- Standard Package (Prominent) -->
+          <article class="pricing-card pricing-card-featured reveal">
+            <div class="pricing-badge">Most Popular</div>
+            <div class="pricing-head">
+              <h3 class="pricing-name">Standard Package</h3>
+              <p class="pricing-label">Starting from</p>
+              <div class="pricing-amount">$1,200</div>
+            </div>
+            <ul class="pricing-features">
+              <li>UX Research</li>
+              <li>User Flow &amp; Wireframes</li>
+              <li>Up to 12 Screens</li>
+              <li>Complete UI Design</li>
+              <li>Interactive Prototype</li>
+              <li>2 Revision Rounds</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block pricing-cta" data-package="Standard Package">Let's Discuss Your Project</a>
+          </article>
+
+          <!-- Premium Package -->
+          <article class="pricing-card reveal">
+            <div class="pricing-head">
+              <h3 class="pricing-name">Premium Package</h3>
+              <p class="pricing-label">Starting from</p>
+              <div class="pricing-amount">$2,500</div>
+            </div>
+            <ul class="pricing-features">
+              <li>Full UX Research</li>
+              <li>Complete User Flow</li>
+              <li>Up to 25 Screens</li>
+              <li>Full UI/UX Design</li>
+              <li>Design System</li>
+              <li>Interactive Prototype</li>
+              <li>Developer Handoff</li>
+              <li>3 Revision Rounds</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block pricing-cta" data-package="Premium Package">Let's Discuss Your Project</a>
+          </article>
+        </div>
+
+        <div class="pricing-footer-note reveal">
+          <p>
+            <strong>Note:</strong> All prices listed above are starting estimates in USD ($) and may vary depending on project scope, complexity, and number of screens.
+          </p>
+          <a href="#contact" class="btn btn-lime pricing-custom-cta" data-package="Custom Quote">Request a Custom Quote for Larger Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS & FEEDBACK SECTION ==================== -->
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">CLIENT FEEDBACK</span>
+            <h2 id="testimonials-heading" class="section-title">Client Testimonials &amp; Reviews</h2>
+          </div>
+
+          <div class="reviews-summary" aria-label="Approved reviews summary">
+            <div class="summary-stat">
+              <span class="summary-label">Average Rating</span>
+              <strong class="summary-value" id="average-rating-value">—</strong>
+            </div>
+            <div class="summary-stat">
+              <span class="summary-label">Approved Reviews</span>
+              <strong class="summary-value" id="total-reviews-value">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-layout">
+          <!-- Approved Reviews Display -->
+          <div class="reviews-display-area reveal">
+            <div id="approved-reviews-list" class="reviews-grid" aria-live="polite">
+              <!-- Populated dynamically by script.js only when approved reviews exist -->
+            </div>
+          </div>
+
+          <!-- Guest Review Submission Form -->
+          <div class="review-form-card reveal">
+            <h3 class="form-card-title">Leave a Client Review</h3>
+            <p class="form-card-subtitle">
+              Worked with Esraa on a project? Share your feedback below. Reviews are moderated by Esraa before appearing publicly; your email is never published.
+            </p>
+
+            <form id="review-form" novalidate>
+              <!-- Honeypot field for spam protection -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="review-website">Leave this field blank</label>
+                <input type="text" id="review-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="review-name">Client Name <span class="req">*</span></label>
+                  <input type="text" id="review-name" name="clientName" required placeholder="Your full name" autocomplete="name">
+                  <span class="field-error" id="review-name-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="review-email">Email <span class="req">*</span></label>
+                  <input type="email" id="review-email" name="email" required placeholder="you@company.com" autocomplete="email">
+                  <span class="field-error" id="review-email-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="review-project">Project Name <span class="req">*</span></label>
+                <input type="text" id="review-project" name="projectName" required placeholder="e.g., E-commerce Mobile App">
+                <span class="field-error" id="review-project-error" role="alert"></span>
+              </div>
+
+              <fieldset class="form-group rating-fieldset">
+                <legend>Star Rating <span class="req">*</span></legend>
+                <div class="star-rating-input" role="radiogroup" aria-label="Star rating from 1 to 5">
+                  <input type="radio" id="star-5" name="rating" value="5">
+                  <label for="star-5" title="5 stars" aria-label="5 stars">★</label>
+                  <input type="radio" id="star-4" name="rating" value="4">
+                  <label for="star-4" title="4 stars" aria-label="4 stars">★</label>
+                  <input type="radio" id="star-3" name="rating" value="3">
+                  <label for="star-3" title="3 stars" aria-label="3 stars">★</label>
+                  <input type="radio" id="star-2" name="rating" value="2">
+                  <label for="star-2" title="2 stars" aria-label="2 stars">★</label>
+                  <input type="radio" id="star-1" name="rating" value="1">
+                  <label for="star-1" title="1 star" aria-label="1 star">★</label>
+                </div>
+                <span class="field-error" id="review-rating-error" role="alert"></span>
+              </fieldset>
+
+              <div class="form-group">
+                <label for="review-feedback">Written Feedback <span class="req">*</span></label>
+                <textarea id="review-feedback" name="feedback" rows="4" required placeholder="Share your experience working with Esraa..."></textarea>
+                <span class="field-error" id="review-feedback-error" role="alert"></span>
+              </div>
+
+              <div id="review-form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="review-submit-btn">Submit Review</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info-panel reveal">
+            <span class="section-eyebrow">CONTACT</span>
+            <h2 id="contact-heading" class="section-title contact-title">Let's Work Together</h2>
+            <p class="contact-description">Have a project in mind? I'd love to hear about it.</p>
+
+            <div class="contact-links-grid">
+              <a href="mailto:eskhaled63@gmail.com" class="contact-card">
+                <span class="contact-card-label">Email</span>
+                <strong class="contact-card-value">eskhaled63@gmail.com</strong>
+              </a>
+
+              <a href="https://wa.me/201110724205" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span class="contact-card-label">WhatsApp</span>
+                <strong class="contact-card-value">+20 01110724205</strong>
+              </a>
+
+              <a href="https://www.linkedin.com/in/esraa-khaledd/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span class="contact-card-label">LinkedIn</span>
+                <strong class="contact-card-value">linkedin.com/in/esraa-khaledd</strong>
+              </a>
+
+              <a href="https://www.behance.net/esraaaboelnaga" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span class="contact-card-label">Behance</span>
+                <strong class="contact-card-value">behance.net/esraaaboelnaga</strong>
+              </a>
+            </div>
+
+            <div class="cv-cta-wrap">
+              <a
+                href="https://drive.google.com/file/d/1UTZ50-xijkTkQsTYL51YQxJ5xPgqM-RE/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-lime btn-lg cv-btn"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" x2="12" y1="15" y2="3"></line>
+                </svg>
+                <span>Download CV</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-panel reveal">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Name <span class="req">*</span></label>
+                  <input type="text" id="contact-name" name="name" required placeholder="Your name" autocomplete="name">
+                  <span class="field-error" id="contact-name-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email <span class="req">*</span></label>
+                  <input type="email" id="contact-email" name="email" required placeholder="you@example.com" autocomplete="email">
+                  <span class="field-error" id="contact-email-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span class="req">*</span></label>
+                <input type="text" id="contact-subject" name="subject" required placeholder="Project inquiry, collaboration, or role">
+                <span class="field-error" id="contact-subject-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="req">*</span></label>
+                <textarea id="contact-message" name="message" rows="5" required placeholder="Tell me about your product, timeline, and goals..."></textarea>
+                <span class="field-error" id="contact-message-error" role="alert"></span>
+              </div>
+
+              <div id="contact-form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="contact-submit-btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-row">
+            <span class="brand-mark" aria-hidden="true">EK</span>
+            <div>
+              <strong class="footer-name">Esraa Khaled</strong>
+              <span class="footer-role">UI/UX Designer</span>
+            </div>
+          </div>
+          <p class="footer-statement">
+            Designing intuitive, user-centered mobile applications, websites, and dashboards that help businesses transform ideas into meaningful digital experiences.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#process">My Design Process</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Prices</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-connect-col">
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-social-list">
+            <li><a href="mailto:eskhaled63@gmail.com">eskhaled63@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/esraa-khaledd/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.behance.net/esraaaboelnaga" target="_blank" rel="noopener noreferrer">Behance</a></li>
+            <li><a href="https://wa.me/201110724205" target="_blank" rel="noopener noreferrer">WhatsApp (+20 01110724205)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Esraa Khaled. All Rights Reserved.</p>
+        <span class="footer-accent-pill">Available for UI/UX Projects &amp; Opportunities</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== REUSABLE CASE STUDY MODAL ==================== -->
+  <div
+    class="modal-backdrop"
+    id="case-study-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close case study">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== BACK TO TOP BUTTON ==================== -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+    hidden
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+</body>
+</html>
